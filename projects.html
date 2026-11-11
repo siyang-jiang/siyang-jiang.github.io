@@ -34,8 +34,25 @@
     .project-links a:first-child {
         font-weight: 600;
     }
-    .project-challenge {
-        margin-bottom: 24px;
+    .challenge-photos {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        margin-bottom: 16px;
+    }
+    .challenge-photos figure {
+        margin: 0;
+    }
+    .challenge-photos img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+    }
+    .challenge-photos figcaption {
+        margin-top: 6px;
+        color: #555;
+        font-size: 0.95em;
     }
     .pub-card {
         background: #f9f9f9;
@@ -73,6 +90,11 @@
     .copyright {
         text-align: center;
     }
+    @media (max-width: 640px) {
+        .challenge-photos {
+            grid-template-columns: 1fr;
+        }
+    }
     @media (max-width: 480px) {
         .project-links {
             gap: 10px 18px;
@@ -109,7 +131,21 @@
         <a href="https://openaiotlab.github.io/CUHK-X/benchmarks.html">Benchmarks ↗</a>
         <a href="https://openaiotlab.github.io/CUHK-X/explorer/">Interactive Explorer ↗</a>
     </nav>
-    <p class="project-challenge"><a href="https://openaiotlab.github.io/CUHK-X-Challenge/"><span aria-hidden="true">&#127937;</span> CUHK-X Challenge (Co-located with UbiComp/ISWC 2026) ↗</a></p>
+</section>
+
+<section aria-labelledby="challenge">
+    <h2 id="challenge">Challenge</h2>
+    <div class="challenge-photos">
+        <figure>
+            <img src="docs/assets/cuhk-x/audience.jpg" width="1920" height="1280" alt="Participants and organizers seated in the audience at the CUHK-X Grand Finals">
+            <figcaption>Grand Finals audience</figcaption>
+        </figure>
+        <figure>
+            <img src="docs/assets/cuhk-x/group-photo.jpg" width="1440" height="960" alt="CUHK-X Challenge participants posing together at the awards ceremony">
+            <figcaption>Awards ceremony group photo</figcaption>
+        </figure>
+    </div>
+    <p><a href="https://openaiotlab.github.io/CUHK-X-Challenge/"><span aria-hidden="true">&#127937;</span> CUHK-X Challenge (Co-located with UbiComp/ISWC 2026) ↗</a></p>
 </section>
 
 <section aria-labelledby="related-publications">
