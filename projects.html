@@ -34,6 +34,17 @@
     .project-links a:first-child {
         font-weight: 600;
     }
+    .challenge-heading {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0.25em 0.6em;
+        line-height: 1.3;
+    }
+    .challenge-heading a {
+        font-size: 1rem;
+        font-weight: normal;
+    }
     .challenge-photos {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -134,7 +145,11 @@
 </section>
 
 <section aria-labelledby="challenge">
-    <h2 id="challenge">Challenge</h2>
+    <h2 id="challenge" class="challenge-heading">
+        <span>CUHK-X Challenge</span>
+        <a href="https://openaiotlab.github.io/CUHK-X-Challenge/" aria-label="CUHK-X Challenge website (Co-located with UbiComp/ISWC 2026)"><span aria-hidden="true">&#127937;</span> (Co-located with UbiComp/ISWC 2026) ↗</a>
+    </h2>
+    <p>I co-chaired the competition with Zhenyu Yan and Hongkai Chen. We organized two Kaggle tracks on human activity recognition and reasoning, followed by the grand finals in Shanghai.</p>
     <div class="challenge-photos">
         <figure>
             <img src="docs/assets/cuhk-x/audience.jpg" width="1920" height="1280" alt="Participants and organizers seated in the audience at the CUHK-X Grand Finals">
@@ -145,7 +160,6 @@
             <figcaption>Awards ceremony group photo</figcaption>
         </figure>
     </div>
-    <p><a href="https://openaiotlab.github.io/CUHK-X-Challenge/"><span aria-hidden="true">&#127937;</span> CUHK-X Challenge (Co-located with UbiComp/ISWC 2026) ↗</a></p>
 </section>
 
 <section aria-labelledby="related-publications">
